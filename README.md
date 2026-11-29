@@ -7,7 +7,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg" />
-    <img src="assets/typing-dark.svg" width="720" alt="Shipping agentic AI to 8,000+ pharma field users · Building LLM workflows with LangGraph & Azure OpenAI · RAG, tool calling, structured outputs & guardrails · Deploying to production on Docker + AWS EKS" />
+    <img src="assets/typing-dark.svg" width="720" alt="Shipping agentic AI into enterprise production · Building LLM workflows with LangGraph & Azure OpenAI · RAG, tool calling, structured outputs & guardrails · Deploying to production on Docker + AWS EKS" />
   </picture>
 </p>
 
@@ -23,13 +23,13 @@
 <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
 ## About
 
-I'm **Bhanu**, a **Forward Deployed Engineer on Axtria's agentic AI team**. I help build and ship an incentive-compensation agent (LangGraph, Azure OpenAI, RAG, AWS EKS) that is **live for 8,000+ field users across 10+ global pharma companies**. I work directly with client business and IT teams to take LLM systems from the codebase into their production environments, then keep them healthy there.
+I'm **Bhanu**, a **Forward Deployed Engineer working on agentic AI**. I help build and ship LLM agents (LangGraph, Azure OpenAI, RAG, AWS EKS) that run in production for enterprise users, and I work directly with business and IT teams to take these systems from the codebase into real environments, then keep them healthy there.
 
 ```python
 @dataclass
 class Engineer:
     name: str = "M Bhanu Uday"
-    role: str = "Forward Deployed Engineer (AI) @ Axtria"
+    role: str = "Forward Deployed Engineer (AI)"
     builds: tuple = ("LLM agents", "multi-agent orchestration", "RAG pipelines")
     ships_with: tuple = ("LangGraph", "Azure OpenAI", "Docker", "AWS EKS")
     education: str = "M.Tech CSE, IIIT Delhi"
@@ -50,14 +50,14 @@ class Engineer:
     <td valign="top">
       <b>Forward Deployed Engineer (AI)</b> &nbsp;<sub>Jun 2026 – Present</sub>
       <ul>
-        <li>Development and deployment team for Axtria's agentic AI solution for pharma incentive compensation. Field reps get their performance, payout details and charts in under 2 minutes instead of digging through IC reports in Salesforce.</li>
-        <li>Live for <b>8,000+ field users across 10+ top global pharma companies</b>; configure and deploy the agent into clients' production Salesforce environments with their business and IT teams.</li>
+        <li>Development and deployment team for an enterprise conversational AI agent that turns complex business reports into answers and charts in minutes.</li>
+        <li>Work directly with business and IT teams to configure and deploy the agent into production environments.</li>
         <li>LLM workflows in LangGraph + Azure OpenAI (multi-step reasoning, tool calling, structured outputs, guardrails) and <code>text-embedding-3-large</code> document processing and RAG retrieval.</li>
         <li>Docker containerization and deployment to AWS EKS; production support through logging, telemetry, health checks and incident triage.</li>
       </ul>
       <b>Software Engineer</b> &nbsp;<sub>Jul 2025 – May 2026</sub>
       <ul>
-        <li>Core team for a full-stack AI decision-intelligence platform for pharma sales-force sizing, combining multiple sizing and promotion-response models.</li>
+        <li>Core team for a full-stack AI decision-intelligence platform that combines multiple analytical models.</li>
         <li>Hybrid agent orchestrator: LLM intent routing plus stateful LangGraph workflows for recommendation, scenario simulation and model execution, on Azure OpenAI and PostgreSQL.</li>
         <li>Reusable React + TypeScript dashboard and scenario-modeling components on Python APIs.</li>
         <li>Data Quality agent with validation checks and telemetry that <b>cut decision turnaround by 50%</b>.</li>
@@ -100,7 +100,6 @@ class Engineer:
       <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,git,linux&theme=dark" height="40" alt="Docker, Kubernetes, AWS, Azure, Git, Linux" />
       &nbsp;
       <img src="https://img.shields.io/badge/PySpark-161B22?style=flat-square&logo=apachespark&logoColor=58A6FF" alt="PySpark" />
-      <img src="https://img.shields.io/badge/Salesforce-161B22?style=flat-square" alt="Salesforce" />
     </td>
   </tr>
   <tr>
@@ -201,7 +200,7 @@ class Engineer:
     <img src="profile/snake-dark.svg" width="100%" alt="Snake eating the contribution graph" />
   </picture>
 </p>
-<p align="center"><sub>These stats cover public GitHub activity only; my work at Axtria is not shown here.</sub></p>
+<p align="center"><sub>These stats cover public GitHub activity only; professional work is not shown here.</sub></p>
 
 <!-- ───────────────────────────── CONNECT ───────────────────────────── -->
 <h2 id="connect">Connect</h2>
