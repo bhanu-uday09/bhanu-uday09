@@ -50,21 +50,17 @@ class Engineer:
     <td valign="top">
       <b>Forward Deployed Engineer (AI)</b> &nbsp;<sub>Jun 2026 – Present</sub>
       <ul>
-        <li>Development and deployment team for an enterprise conversational AI agent that turns complex business reports into answers and charts in minutes.</li>
-        <li>Work directly with business and IT teams to configure and deploy the agent into production environments.</li>
-        <li>LLM workflows in LangGraph + Azure OpenAI (multi-step reasoning, tool calling, structured outputs, guardrails) and <code>text-embedding-3-large</code> document processing and RAG retrieval.</li>
-        <li>Docker containerization and deployment to AWS EKS; production support through logging, telemetry, health checks and incident triage.</li>
+        <li>Build and deploy an enterprise conversational AI agent with LangGraph + Azure OpenAI: tool calling, structured outputs, guardrails and RAG.</li>
+        <li>Ship it to production on Docker + AWS EKS and keep it healthy with logging, telemetry and incident triage.</li>
       </ul>
       <b>Software Engineer</b> &nbsp;<sub>Jul 2025 – May 2026</sub>
       <ul>
-        <li>Core team for a full-stack AI decision-intelligence platform that combines multiple analytical models.</li>
-        <li>Hybrid agent orchestrator: LLM intent routing plus stateful LangGraph workflows for recommendation, scenario simulation and model execution, on Azure OpenAI and PostgreSQL.</li>
-        <li>Reusable React + TypeScript dashboard and scenario-modeling components on Python APIs.</li>
-        <li>Data Quality agent with validation checks and telemetry that <b>cut decision turnaround by 50%</b>.</li>
+        <li>Core team for a full-stack AI decision-intelligence platform: LangGraph agent orchestration, React + TypeScript UI, Python APIs.</li>
+        <li>Worked on a Data Quality agent that <b>cut decision turnaround by 50%</b>.</li>
       </ul>
       <b>Software Analyst Intern</b> &nbsp;<sub>Jan 2025 – Jul 2025</sub>
       <ul>
-        <li>Python / PySpark / SQL ETL pipelines on Amazon S3, with automated validation that ran <b>35% faster</b>.</li>
+        <li>Python / PySpark / SQL ETL pipelines on Amazon S3; automated validation <b>35% faster</b>.</li>
       </ul>
     </td>
   </tr>
@@ -158,7 +154,6 @@ class Engineer:
       <ul>
         <li>Claude Certified Developer – Foundations</li>
         <li>AWS Certified AI Practitioner</li>
-        <li>LangChain course</li>
       </ul>
     </td>
     <td width="34%" valign="top">
@@ -172,7 +167,6 @@ class Engineer:
       <b>Achievements</b>
       <ul>
         <li>GATE CSE 2023 — 94.8 percentile</li>
-        <li>INMO 2018 qualifier</li>
         <li>Teaching Assistant, Data Structures — IIIT Delhi</li>
       </ul>
     </td>
