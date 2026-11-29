@@ -25,12 +25,12 @@ def hero() -> str:
     term_x, term_y, term_w, term_h = 742, 52, 400, 236
     lines = [
         ("$", "whoami", 0.6),
-        ("", "forward deployed engineer @ axtria", 1.1),
+        ("", "forward deployed engineer (ai)", 1.1),
         ("$", "cat stack.txt", 1.7),
         ("", "langgraph  azure-openai  rag  eks", 2.2),
-        ("$", "cat impact.txt", 2.8),
-        ("", "8,000+ field users", 3.3),
-        ("", "10+ pharma clients", 3.5),
+        ("$", "cat focus.txt", 2.8),
+        ("", "llm agents  tool calling  guardrails", 3.3),
+        ("", "prototype -> production", 3.5),
     ]
     term_lines = []
     y = term_y + 70
@@ -104,7 +104,7 @@ def hero() -> str:
 def typing(fg: str = TEXT, cursor_col: str = ACCENT) -> str:
     """Typewriter effect in pure CSS (steps()), so the file stays tiny."""
     lines = [
-        "Shipping agentic AI to 8,000+ pharma field users",
+        "Shipping agentic AI into enterprise production",
         "Building LLM workflows with LangGraph & Azure OpenAI",
         "RAG, tool calling, structured outputs & guardrails",
         "Deploying to production on Docker + AWS EKS",
