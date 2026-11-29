@@ -1,7 +1,7 @@
 """Builds the static/animated SVG assets used by the profile README.
 
 Run:  python3 scripts/build_assets.py
-Outputs: assets/hero.svg, assets/typing.svg, assets/divider.svg, assets/footer.svg
+Outputs: assets/hero.svg, assets/typing-{dark,light}.svg, assets/divider.svg, assets/footer.svg
 
 Design tokens (keep in sync with the workflow card options):
   bg #0D1117 · surface #161B22 · border #30363D · text #E6EDF3
@@ -25,12 +25,12 @@ def hero() -> str:
     term_x, term_y, term_w, term_h = 742, 52, 400, 236
     lines = [
         ("$", "whoami", 0.6),
-        ("", "bhanu-uday09", 1.1),
+        ("", "forward deployed engineer @ axtria", 1.1),
         ("$", "cat stack.txt", 1.7),
-        ("", "kotlin  c++  python  sql", 2.2),
-        ("$", "ls ./projects", 2.8),
-        ("", "TransitGuide  Samachar", 3.3),
-        ("", "ImageSteganography  MyShell", 3.5),
+        ("", "langgraph  azure-openai  rag  eks", 2.2),
+        ("$", "cat impact.txt", 2.8),
+        ("", "8,000+ field users", 3.3),
+        ("", "10+ pharma clients", 3.5),
     ]
     term_lines = []
     y = term_y + 70
@@ -44,8 +44,8 @@ def hero() -> str:
         )
         y += 21
     cursor_y = y - 15
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="Bhanu Uday — Software Developer">
-  <title>Bhanu Uday — Software Developer</title>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" role="img" aria-label="M Bhanu Uday — Forward Deployed Engineer, AI">
+  <title>M Bhanu Uday — Forward Deployed Engineer, AI</title>
   <defs>
     <radialGradient id="glowA" cx="18%" cy="20%" r="55%">
       <stop offset="0" stop-color="{ACCENT}" stop-opacity="0.20"/>
@@ -74,9 +74,9 @@ def hero() -> str:
   </g>
   <rect x="0.5" y="0.5" width="{W-1}" height="{H-1}" rx="18" fill="none" stroke="{BORDER}"/>
 
-  <text x="64" y="104" font-family="{MONO}" font-size="16" fill="{ACCENT}" letter-spacing="1">// software developer</text>
+  <text x="64" y="104" font-family="{MONO}" font-size="16" fill="{ACCENT}" letter-spacing="1">// forward deployed engineer · ai</text>
   <text x="60" y="176" font-family="{SANS}" font-size="66" font-weight="700" fill="{TEXT}" letter-spacing="-1">Bhanu Uday</text>
-  <text x="64" y="220" font-family="{SANS}" font-size="22" fill="{MUTED}">Android  ·  Systems in C++  ·  Data &amp; LLM-powered apps</text>
+  <text x="64" y="220" font-family="{SANS}" font-size="22" fill="{MUTED}">Agentic AI  ·  LLM workflows  ·  Production deployments</text>
   <rect x="64" y="248" width="132" height="4" rx="2" fill="url(#bar)">
     <animate attributeName="width" values="132;188;132" dur="6s" repeatCount="indefinite"/>
   </rect>
@@ -104,10 +104,10 @@ def hero() -> str:
 def typing(fg: str = TEXT, cursor_col: str = ACCENT) -> str:
     """Typewriter effect in pure CSS (steps()), so the file stays tiny."""
     lines = [
-        "Building native Android apps with Kotlin & Jetpack Compose",
-        "Writing systems tools in modern C++",
-        "Integrating data with Python, PostgreSQL & MongoDB",
-        "Bringing LLMs into real, usable products",
+        "Shipping agentic AI to 8,000+ pharma field users",
+        "Building LLM workflows with LangGraph & Azure OpenAI",
+        "RAG, tool calling, structured outputs & guardrails",
+        "Deploying to production on Docker + AWS EKS",
     ]
     W, H, FS = 900, 44, 20
     CW = FS * 0.6  # monospace advance
