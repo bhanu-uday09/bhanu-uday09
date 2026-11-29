@@ -1,20 +1,21 @@
 <!-- ───────────────────────────── HERO ───────────────────────────── -->
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Bhanu Uday — Software Developer · Android · Systems in C++ · Data & LLM-powered apps" />
+  <img src="assets/hero.svg" width="100%" alt="M Bhanu Uday — Forward Deployed Engineer, AI · Agentic AI · LLM workflows · Production deployments" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/typing-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/typing-light.svg" />
-    <img src="assets/typing-dark.svg" width="720" alt="Building native Android apps · Writing systems tools in C++ · Integrating data with Python · Bringing LLMs into real products" />
+    <img src="assets/typing-dark.svg" width="720" alt="Shipping agentic AI to 8,000+ pharma field users · Building LLM workflows with LangGraph & Azure OpenAI · RAG, tool calling, structured outputs & guardrails · Deploying to production on Docker + AWS EKS" />
   </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/bhanu-uday09?tab=followers"><img src="https://img.shields.io/github/followers/bhanu-uday09?style=flat-square&logo=github&logoColor=E6EDF3&label=Followers&labelColor=161B22&color=3DDC84" alt="GitHub followers" /></a>
+  <a href="https://www.linkedin.com/in/m-bhanu-uday"><img src="https://img.shields.io/badge/LinkedIn-m--bhanu--uday-161B22?style=flat-square&labelColor=161B22&color=58A6FF" alt="LinkedIn" /></a>
+  <a href="mailto:mbhanu.uday@gmail.com"><img src="https://img.shields.io/badge/Email-mbhanu.uday@gmail.com-161B22?style=flat-square&logo=gmail&logoColor=E6EDF3&labelColor=161B22&color=3DDC84" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Hyderabad-open_to_relocation-161B22?style=flat-square&labelColor=161B22&color=58A6FF" alt="Hyderabad, open to relocation" />
   <img src="https://komarev.com/ghpvc/?username=bhanu-uday09&style=flat-square&color=3DDC84&label=Profile+views" alt="Profile views" />
-  <a href="#connect"><img src="https://img.shields.io/badge/Open_to-collaborations-161B22?style=flat-square&labelColor=161B22&color=58A6FF" alt="Open to collaborations" /></a>
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt="" /></p>
@@ -22,25 +23,52 @@
 <!-- ───────────────────────────── ABOUT ───────────────────────────── -->
 ## About
 
-I'm **Bhanu**, a software developer who likes building across layers: native **Android** apps in Kotlin and Jetpack Compose, **systems tools in C++**, and **Python backends** that pull data from many messy sources into one clean experience. My favourite projects are the ones where those layers meet — a C++ summarizer called from an Android app over JNI, or an LLM chatbot sitting on top of an integrated travel database.
+I'm **Bhanu**, a **Forward Deployed Engineer on Axtria's agentic AI team**. I help build and ship an incentive-compensation agent (LangGraph, Azure OpenAI, RAG, AWS EKS) that is **live for 8,000+ field users across 10+ global pharma companies**. I work directly with client business and IT teams to take LLM systems from the codebase into their production environments, then keep them healthy there.
 
-```kotlin
-data class Developer(
-    val name: String = "M Bhanu Uday",
-    val focus: List<String> = listOf(
-        "Android", "Systems in C++", "Data integration", "LLM apps",
-    ),
-    val languages: List<String> = listOf("Kotlin", "C++", "Python", "Java", "SQL"),
-    val buildsWith: List<String> = listOf(
-        "Jetpack Compose", "Firebase", "Flask", "PostgreSQL", "MongoDB", "LangChain",
-    ),
-    val enjoys: String = "turning ideas and raw data into products people use",
-)
+```python
+@dataclass
+class Engineer:
+    name: str = "M Bhanu Uday"
+    role: str = "Forward Deployed Engineer (AI) @ Axtria"
+    builds: tuple = ("LLM agents", "multi-agent orchestration", "RAG pipelines")
+    ships_with: tuple = ("LangGraph", "Azure OpenAI", "Docker", "AWS EKS")
+    education: str = "M.Tech CSE, IIIT Delhi"
+    based_in: str = "Hyderabad (preferred) · open to relocation"
 ```
 
-<!-- Edit these two lines whenever your focus changes. -->
-- **Going deeper into:** LLM-powered applications, modern Android architecture, and performance engineering in C++
-- **Looking for:** software engineering opportunities and collaborations across mobile, backend and applied AI
+<br />
+
+<!-- ───────────────────────────── EXPERIENCE ───────────────────────────── -->
+## Experience
+
+<table>
+  <tr>
+    <td width="210" valign="top">
+      <b>Axtria India Pvt Ltd</b><br />
+      <sub>Jan 2025 – Present</sub>
+    </td>
+    <td valign="top">
+      <b>Forward Deployed Engineer (AI)</b> &nbsp;<sub>Jun 2026 – Present</sub>
+      <ul>
+        <li>Development and deployment team for Axtria's agentic AI solution for pharma incentive compensation. Field reps get their performance, payout details and charts in under 2 minutes instead of digging through IC reports in Salesforce.</li>
+        <li>Live for <b>8,000+ field users across 10+ top global pharma companies</b>; configure and deploy the agent into clients' production Salesforce environments with their business and IT teams.</li>
+        <li>LLM workflows in LangGraph + Azure OpenAI (multi-step reasoning, tool calling, structured outputs, guardrails) and <code>text-embedding-3-large</code> document processing and RAG retrieval.</li>
+        <li>Docker containerization and deployment to AWS EKS; production support through logging, telemetry, health checks and incident triage.</li>
+      </ul>
+      <b>Software Engineer</b> &nbsp;<sub>Jul 2025 – May 2026</sub>
+      <ul>
+        <li>Core team for a full-stack AI decision-intelligence platform for pharma sales-force sizing, combining multiple sizing and promotion-response models.</li>
+        <li>Hybrid agent orchestrator: LLM intent routing plus stateful LangGraph workflows for recommendation, scenario simulation and model execution, on Azure OpenAI and PostgreSQL.</li>
+        <li>Reusable React + TypeScript dashboard and scenario-modeling components on Python APIs.</li>
+        <li>Data Quality agent with validation checks and telemetry that <b>cut decision turnaround by 50%</b>.</li>
+      </ul>
+      <b>Software Analyst Intern</b> &nbsp;<sub>Jan 2025 – Jul 2025</sub>
+      <ul>
+        <li>Python / PySpark / SQL ETL pipelines on Amazon S3, with automated validation that ran <b>35% faster</b>.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <br />
 
@@ -49,38 +77,35 @@ data class Developer(
 
 <table>
   <tr>
-    <td width="150"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=kotlin,java,cpp,python,js,html,css&theme=dark" height="40" alt="Kotlin, Java, C++, Python, JavaScript, HTML, CSS" /></td>
+    <td width="190"><b>Generative &amp; agentic AI</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/LangGraph-161B22?style=flat-square&logo=langgraph&logoColor=3DDC84" alt="LangGraph" />
+      <img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=3DDC84" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Azure_OpenAI-161B22?style=flat-square" alt="Azure OpenAI" />
+      <img src="https://img.shields.io/badge/Claude_API-161B22?style=flat-square&logo=claude&logoColor=3DDC84" alt="Claude API" />
+      <img src="https://img.shields.io/badge/RAG_·_Embeddings-161B22?style=flat-square" alt="RAG and embeddings" />
+      <img src="https://img.shields.io/badge/Tool_calling-161B22?style=flat-square" alt="Tool calling" />
+      <img src="https://img.shields.io/badge/Structured_outputs-161B22?style=flat-square" alt="Structured outputs" />
+      <img src="https://img.shields.io/badge/Guardrails-161B22?style=flat-square" alt="Guardrails" />
+      <img src="https://img.shields.io/badge/Multi--agent_orchestration-161B22?style=flat-square" alt="Multi-agent orchestration" />
+    </td>
   </tr>
   <tr>
-    <td><b>Android</b></td>
+    <td><b>Languages &amp; full-stack</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,ts,js,react,postgres&theme=dark" height="40" alt="Python, TypeScript, JavaScript, React, PostgreSQL" /></td>
+  </tr>
+  <tr>
+    <td><b>Cloud, DevOps &amp; data</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=androidstudio,gradle,firebase&theme=dark" height="40" alt="Android Studio, Gradle, Firebase" />
+      <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,azure,git,linux&theme=dark" height="40" alt="Docker, Kubernetes, AWS, Azure, Git, Linux" />
       &nbsp;
-      <img src="https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=3DDC84" alt="Jetpack Compose" />
-      <img src="https://img.shields.io/badge/Retrofit-161B22?style=flat-square&logo=square&logoColor=3DDC84" alt="Retrofit" />
-      <img src="https://img.shields.io/badge/JNI_·_NDK-161B22?style=flat-square&logo=android&logoColor=3DDC84" alt="JNI / NDK" />
+      <img src="https://img.shields.io/badge/PySpark-161B22?style=flat-square&logo=apachespark&logoColor=58A6FF" alt="PySpark" />
+      <img src="https://img.shields.io/badge/Salesforce-161B22?style=flat-square" alt="Salesforce" />
     </td>
   </tr>
   <tr>
-    <td><b>Backend &amp; data</b></td>
-    <td>
-      <img src="https://skillicons.dev/icons?i=flask,postgres,mongodb&theme=dark" height="40" alt="Flask, PostgreSQL, MongoDB" />
-      &nbsp;
-      <img src="https://img.shields.io/badge/pandas-161B22?style=flat-square&logo=pandas&logoColor=58A6FF" alt="pandas" />
-      <img src="https://img.shields.io/badge/Jupyter-161B22?style=flat-square&logo=jupyter&logoColor=58A6FF" alt="Jupyter" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>AI / LLM</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=58A6FF" alt="LangChain" />
-      <img src="https://img.shields.io/badge/Groq_·_Llama_3.1-161B22?style=flat-square&logo=meta&logoColor=58A6FF" alt="Groq / Llama 3.1" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Tooling</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,linux,bash,cmake&theme=dark" height="40" alt="Git, GitHub, Linux, Bash, CMake" /></td>
+    <td><b>Earlier projects</b></td>
+    <td><img src="https://skillicons.dev/icons?i=kotlin,java,cpp,flask,mongodb&theme=dark" height="32" alt="Kotlin, Java, C++, Flask, MongoDB" /></td>
   </tr>
 </table>
 
@@ -91,48 +116,69 @@ data class Developer(
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu-uday09/TransitGuide">TransitGuide</a></h3>
-      <p><sub><b>MULTI-SOURCE TRAVEL SEARCH</b> &nbsp;·&nbsp; course project</sub></p>
-      <p>A Flask web app that brings flights, trains and buses into one search. It pulls from several provider APIs, stages results in MongoDB, integrates them into PostgreSQL airline databases behind a unified view, fuzzy-matches city and station names, and adds a Llama&nbsp;3.1 travel chatbot built with LangChain and Groq.</p>
-      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=58A6FF" alt="Python" />
-      <img src="https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=58A6FF" alt="Flask" />
-      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=58A6FF" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=58A6FF" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=58A6FF" alt="LangChain" />
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu-uday09/Samachar-The-news-app">Samachar — The News App</a></h3>
-      <p><sub><b>ANDROID NEWS READER</b> &nbsp;·&nbsp; team of three</sub></p>
-      <p>A Jetpack Compose news app with category browsing, keyword search, location-based headlines, favourites synced to Firebase, and text-to-speech. Article summaries are generated on-device by a C++ module called from Kotlin through JNI.</p>
-      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=3DDC84" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=3DDC84" alt="Jetpack Compose" />
-      <img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=3DDC84" alt="Firebase" />
-      <img src="https://img.shields.io/badge/C++_·_JNI-161B22?style=flat-square&logo=cplusplus&logoColor=3DDC84" alt="C++ via JNI" />
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/bhanu-uday09/TransitGuide">TransitGuide — Multi-Agent LLM Workflow System</a></h3>
+      <p><sub><b>MULTI-AGENT LLM · TRAVEL SEARCH</b> &nbsp;·&nbsp; Aug 2024 – Dec 2024</sub></p>
+      <p>A multi-agent LangChain + PostgreSQL system that retrieves flight, train and bus data from several provider APIs, validates it and returns structured answers, with a Llama&nbsp;3.1 chatbot on Groq. Automated quality checks <b>cut data inconsistencies by 50%</b>.</p>
+      <img src="https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=3DDC84" alt="LangChain" />
+      <img src="https://img.shields.io/badge/Python-161B22?style=flat-square&logo=python&logoColor=3DDC84" alt="Python" />
+      <img src="https://img.shields.io/badge/PostgreSQL-161B22?style=flat-square&logo=postgresql&logoColor=3DDC84" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MongoDB-161B22?style=flat-square&logo=mongodb&logoColor=3DDC84" alt="MongoDB" />
+      <img src="https://img.shields.io/badge/Flask-161B22?style=flat-square&logo=flask&logoColor=3DDC84" alt="Flask" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu-uday09/ImageSteganography">Image Steganography</a></h3>
-      <p><sub><b>SECURE MESSAGING IN PIXELS</b> &nbsp;·&nbsp; Android</sub></p>
-      <p>Hides secret text inside ordinary images. Each message is GZIP-compressed, AES-encrypted and then embedded with an LSB scheme that packs one byte into four pixels — half the space of the classic approach — following Ibrahim &amp; Kuan's published algorithm.</p>
-      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=3DDC84" alt="Kotlin" />
-      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=3DDC84" alt="Java" />
-      <img src="https://img.shields.io/badge/AES-161B22?style=flat-square&logo=letsencrypt&logoColor=3DDC84" alt="AES encryption" />
-      <img src="https://img.shields.io/badge/Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=3DDC84" alt="Jetpack Compose" />
+      <h3><a href="https://github.com/bhanu-uday09/Samachar-The-news-app">Samachar — The News App</a></h3>
+      <p><sub><b>ANDROID</b> &nbsp;·&nbsp; team of three</sub></p>
+      <p>Jetpack Compose news reader with location-based headlines, Firebase favourites, text-to-speech, and on-device summaries from a C++ module called through JNI.</p>
+      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=58A6FF" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=58A6FF" alt="Firebase" />
+      <img src="https://img.shields.io/badge/C++_·_JNI-161B22?style=flat-square&logo=cplusplus&logoColor=58A6FF" alt="C++ via JNI" />
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/bhanu-uday09/MyShell---Simple-Command-Line-Shell">MyShell</a></h3>
-      <p><sub><b>COMMAND-LINE SHELL</b> &nbsp;·&nbsp; C++17, built with a partner</sub></p>
-      <p>A shell built on <code>std::filesystem</code> with <code>cd</code>, <code>ls</code>, <code>mv</code>, <code>cp</code> and <code>rm</code>, including recursive, interactive and backup modes. Recursive operations can run multithreaded, and were profiled against generated directory trees of up to 100&nbsp;GB.</p>
-      <img src="https://img.shields.io/badge/C++17-161B22?style=flat-square&logo=cplusplus&logoColor=58A6FF" alt="C++17" />
-      <img src="https://img.shields.io/badge/Multithreading-161B22?style=flat-square&logo=linux&logoColor=58A6FF" alt="Multithreading" />
-      <img src="https://img.shields.io/badge/Make-161B22?style=flat-square&logo=gnu&logoColor=58A6FF" alt="Make" />
+      <h3><a href="https://github.com/bhanu-uday09/ImageSteganography">Image Steganography</a></h3>
+      <p><sub><b>ANDROID · SECURITY</b></sub></p>
+      <p>Hides text inside images: GZIP compression, AES encryption, then LSB embedding that packs one byte into four pixels, following Ibrahim &amp; Kuan's published algorithm.</p>
+      <img src="https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=58A6FF" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Java-161B22?style=flat-square&logo=openjdk&logoColor=58A6FF" alt="Java" />
+      <img src="https://img.shields.io/badge/AES-161B22?style=flat-square&logo=letsencrypt&logoColor=58A6FF" alt="AES" />
     </td>
   </tr>
 </table>
 
 <p align="right"><a href="https://github.com/bhanu-uday09?tab=repositories"><sub>All repositories →</sub></a></p>
+
+<!-- ───────────────────────────── CREDENTIALS ───────────────────────────── -->
+## Credentials
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <b>Certifications</b>
+      <ul>
+        <li>Claude Certified Developer – Foundations</li>
+        <li>AWS Certified AI Practitioner</li>
+        <li>LangChain course</li>
+      </ul>
+    </td>
+    <td width="34%" valign="top">
+      <b>Education</b>
+      <ul>
+        <li><b>M.Tech, CSE</b> — IIIT Delhi<br /><sub>2023 – 2025</sub></li>
+        <li><b>B.Tech, CSE (Hons.)</b> — Shri Shankaracharya Technical Campus, Bhilai<br /><sub>2019 – 2023</sub></li>
+      </ul>
+    </td>
+    <td width="33%" valign="top">
+      <b>Achievements</b>
+      <ul>
+        <li>GATE CSE 2023 — 94.8 percentile</li>
+        <li>INMO 2018 qualifier</li>
+        <li>Teaching Assistant, Data Structures — IIIT Delhi</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 <!-- ───────────────────────────── STATS ───────────────────────────── -->
 ## GitHub at a glance
@@ -155,21 +201,17 @@ data class Developer(
     <img src="profile/snake-dark.svg" width="100%" alt="Snake eating the contribution graph" />
   </picture>
 </p>
+<p align="center"><sub>These stats cover public GitHub activity only; my work at Axtria is not shown here.</sub></p>
 
 <!-- ───────────────────────────── CONNECT ───────────────────────────── -->
 <h2 id="connect">Connect</h2>
 
-<p>
-  Have an idea, a project, or a role that fits? The quickest way to reach me is through GitHub.
-</p>
+<p>Working on agentic AI in production, or need someone to take an LLM system from prototype to real users? Let's talk.</p>
 
 <p>
+  <a href="https://www.linkedin.com/in/m-bhanu-uday"><img src="https://img.shields.io/badge/LinkedIn-m--bhanu--uday-161B22?style=for-the-badge&labelColor=161B22&color=58A6FF" alt="LinkedIn" /></a>
+  <a href="mailto:mbhanu.uday@gmail.com"><img src="https://img.shields.io/badge/Email-mbhanu.uday@gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=E6EDF3&labelColor=161B22&color=3DDC84" alt="Email" /></a>
   <a href="https://github.com/bhanu-uday09"><img src="https://img.shields.io/badge/GitHub-bhanu--uday09-161B22?style=for-the-badge&logo=github&logoColor=E6EDF3&labelColor=161B22&color=3DDC84" alt="GitHub" /></a>
-  <!-- Uncomment and fill in to add more channels (same style keeps the design consistent):
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-YOUR--NAME-161B22?style=for-the-badge&labelColor=161B22&color=58A6FF" alt="LinkedIn" /></a>
-  <a href="mailto:YOU@EXAMPLE.COM"><img src="https://img.shields.io/badge/Email-Say_hello-161B22?style=for-the-badge&logo=gmail&logoColor=E6EDF3&labelColor=161B22&color=3DDC84" alt="Email" /></a>
-  <a href="https://YOUR-PORTFOLIO.DEV"><img src="https://img.shields.io/badge/Portfolio-Visit-161B22?style=for-the-badge&logo=googlechrome&logoColor=E6EDF3&labelColor=161B22&color=58A6FF" alt="Portfolio" /></a>
-  -->
 </p>
 
 <p align="center">
